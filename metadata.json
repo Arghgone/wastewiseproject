@@ -1,0 +1,8 @@
+{
+  "name": "WasteWise Pantry",
+  "description": "An ecological-conscious pantry management application that tracks food waste, storage tips, and environmental impact.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
